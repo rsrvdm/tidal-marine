@@ -143,15 +143,15 @@ footer img{display:block;width:280px;max-width:90%;margin:0 auto 2rem}
 <script>
 /* DARREN'S DETAILS: fill these in and the whole page updates. */
 const DETAILS = {
-  phone: "",
-  area:  "",
-  hours: "",
+  phone: "0432 399 001",
+  area:  "Old Bar, Tuncurry, Forster, Coomba Park, Harrington and Taree",
+  hours: "Mon–Fri 7am – 5pm",
   abn:   ""
 };
 const all = s => document.querySelectorAll(s);
 for (const k of ["phone","area","hours"])
   if (DETAILS[k]) all(`[data-${k}]`).forEach(e => e.textContent = DETAILS[k]);
-if (DETAILS.area) all("[data-area-head]").forEach(e => e.textContent = DETAILS.area);
+if (DETAILS.head) all("[data-area-head]").forEach(e => e.textContent = DETAILS.head);
 if (DETAILS.phone) {
   const n = DETAILS.phone.replace(/[^\d+]/g, "");
   all("[data-call]").forEach(a => a.href = "tel:" + n);
